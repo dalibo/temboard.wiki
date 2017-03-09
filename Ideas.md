@@ -8,3 +8,4 @@
 - Build docker image for UI
 - Write unit tests; run them on each commit for each PR
 - Execute functionnal tests daily or more
+- Always use `logger = logging.getLogger(__name__)`
