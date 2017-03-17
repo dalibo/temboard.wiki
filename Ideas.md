@@ -9,4 +9,5 @@
 - Write unit tests; run them on each commit for each PR
 - Execute functionnal tests daily or more
 - Always use `logger = logging.getLogger(__name__)`
-- Don't do IO in `temboardui.configuration.Configuraition.__init__`.
+- Don't do IO in `temboardui.configuration.Configuraition.__init__`
+- Localize interface
