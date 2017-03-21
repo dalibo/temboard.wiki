@@ -46,3 +46,9 @@ For some monitoring pages, it may be useful to display them with no menu, navbar
 ![capture du 2017-03-17 14-45-13](https://cloud.githubusercontent.com/assets/319774/24045743/64c8b57c-0b20-11e7-81b7-b715bc3ac817.png)
 
 Pause/resume should be only one button.
+
+## Supervision plugin: duration choice
+
+Here's a good example duration choice (period).
+
+![capture du 2017-03-21 13-44-17](https://cloud.githubusercontent.com/assets/319774/24147917/bdb0fe0a-0e3c-11e7-8f8c-bf695984d114.png)
