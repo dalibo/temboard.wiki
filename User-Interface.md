@@ -53,6 +53,8 @@ Here's a good example duration choice (period).
 
 ![capture du 2017-03-21 13-44-17](https://cloud.githubusercontent.com/assets/319774/24147917/bdb0fe0a-0e3c-11e7-8f8c-bf695984d114.png)
 
+## Supervision plugin: grouping charts by type of metric, some charts are related to system metric only (loadavg, cpu, memory etc..) and others are related to PostgreSQL stuffs. It would be nice to identify (visually) each type and grouping charts for each type.
+
 ## Dashboard plugin: More responsive
 
 Currently the panels in the dashboard page have a fixed width. We could probably make them more responsive.
