@@ -60,3 +60,11 @@ Some charts are related to system metric only (loadavg, cpu, memory etc..) and o
 ## Dashboard plugin: More responsive
 
 Currently the panels in the dashboard page have a fixed width. We could probably make them more responsive.
+
+## Dashboard and Monitoring: Customizable
+
+It would be nice if users could customize the dashboard and monitoring pages.
+This means that they could for example:
+ - add/remove some charts,
+ - move them around.
+Result of customization should be saved (in local storage for example).
