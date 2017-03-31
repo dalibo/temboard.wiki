@@ -29,13 +29,13 @@ Then each instance could have it's own home page.
 
 ## ~~Settings~~
 
-~~It may be a bit confused what is temboard ui management and DB Settings.
+~~It may be a bit confused what is temboard ui management and DB Settings.~~
 
-I would be in favor of using
- - "Settings" for the UI (users, groups, instances, etc...) with a simple cog icon
+~~I would be in favor of using~~
+ - ~~"Settings" for the UI (users, groups, instances, etc...) with a simple cog icon~~
 ![capture du 2017-03-10 14-57-55](https://cloud.githubusercontent.com/assets/319774/23797836/103d53e2-05a2-11e7-9d7c-e92d1e27cb97.png)
- - "(DB) Configuration" for the database configuration files (pg_hba.conf, postgres.conf) with a multi-cog icon.
-![capture du 2017-03-10 14-58-14](https://cloud.githubusercontent.com/assets/319774/23797837/105a94fc-05a2-11e7-8c54-92a29fc7f4a6.png)~~
+ - ~~"(DB) Configuration" for the database configuration files (pg_hba.conf, postgres.conf) with a multi-cog icon.~~
+![capture du 2017-03-10 14-58-14](https://cloud.githubusercontent.com/assets/319774/23797837/105a94fc-05a2-11e7-8c54-92a29fc7f4a6.png)
 
 ## Full screen
 
