@@ -16,26 +16,26 @@ It would be better to make it more clear to what we are trying to login (ie. tem
 The temboard home page listing the different instances could be cleaned up. A simple list of instance could be used. Maybe not a table but cards.
 Then each instance could have it's own home page.
 
-## Menu
+## ~~Menu~~
 
-Difference between per instance functionalities and temboard general actions could be made more obvious.
-"login", "manage" should not be displayed in the same menu as "dashboard", "supervision", etc...
+~~Difference between per instance functionalities and temboard general actions could be made more obvious.
+"login", "manage" should not be displayed in the same menu as "dashboard", "supervision", etc...~~
 
-## Arrow/expand arrows
+## ~~Arrow/expand arrows~~
 
-It's usually more natural to have an arrow pointing to the right when a panel is collapsed. Currently, it points to the left.
+~~It's usually more natural to have an arrow pointing to the right when a panel is collapsed. Currently, it points to the left.~~
 
 ![capture du 2017-03-07 13-59-34](https://cloud.githubusercontent.com/assets/319774/23657748/fba0218a-033f-11e7-8df4-91a84b4502c5.png)
 
-## Settings
+## ~~Settings~~
 
-It may be a bit confused what is temboard ui management and DB Settings.
+~~It may be a bit confused what is temboard ui management and DB Settings.
 
 I would be in favor of using
  - "Settings" for the UI (users, groups, instances, etc...) with a simple cog icon
 ![capture du 2017-03-10 14-57-55](https://cloud.githubusercontent.com/assets/319774/23797836/103d53e2-05a2-11e7-9d7c-e92d1e27cb97.png)
  - "(DB) Configuration" for the database configuration files (pg_hba.conf, postgres.conf) with a multi-cog icon.
-![capture du 2017-03-10 14-58-14](https://cloud.githubusercontent.com/assets/319774/23797837/105a94fc-05a2-11e7-8c54-92a29fc7f4a6.png)
+![capture du 2017-03-10 14-58-14](https://cloud.githubusercontent.com/assets/319774/23797837/105a94fc-05a2-11e7-8c54-92a29fc7f4a6.png)~~
 
 ## Full screen
 
@@ -57,9 +57,9 @@ Here's a good example duration choice (period).
 
 Some charts are related to system metric only (loadavg, cpu, memory etc..) and others are related to PostgreSQL stuffs. It would be nice to identify (visually) each type and grouping charts for each type.
 
-## Dashboard plugin: More responsive
+## ~~Dashboard plugin: More responsive~~
 
-Currently the panels in the dashboard page have a fixed width. We could probably make them more responsive.
+~~Currently the panels in the dashboard page have a fixed width. We could probably make them more responsive.~~
 
 ## Dashboard and Monitoring: Customizable
 
