@@ -11,6 +11,9 @@ It looks like page headers are clickable. They are not. We should use a color di
 Users can get confused by the different login forms. It's difficult to know which username/password to provide.
 It would be better to make it more clear to what we are trying to login (ie. temboard application or instance).
 
+Edit: It's better now but could be even better by explaining a bit more what the login is for/
+Thomas R. suggest to add something like "Please login to the PostgreSQL agent/instance".
+
 ## Home page
 
 The temboard home page listing the different instances could be cleaned up. A simple list of instance could be used. Maybe not a table but cards.
