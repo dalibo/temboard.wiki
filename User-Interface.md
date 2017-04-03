@@ -44,11 +44,27 @@ Then each instance could have it's own home page.
 
 For some monitoring pages, it may be useful to display them with no menu, navbars and full screen.
 
-## Activity plugin: pause/resume
+## Activity plugin
+
+### pause/resume
 
 ![capture du 2017-03-17 14-45-13](https://cloud.githubusercontent.com/assets/319774/24045743/64c8b57c-0b20-11e7-81b7-b715bc3ac817.png)
 
 Pause/resume should be only one button.
+
+### Terminate backend
+
+Make it so the "terminate backend" button appears only appropriate.
+
+### Reword "Running"
+
+The word running may not be accurate. Actually it shows the list of all the current backends (including blocking or waiting ones).
+
+### Show badges with count of waiting or blocking backends
+
+![capture du 2017-04-03 14-18-09](https://cloud.githubusercontent.com/assets/319774/24608825/7c0375b4-1878-11e7-85a5-b06a1e390151.png)
+
+This would require an addition on the API to ask the agent for a count instead of a complete request.
 
 ## Supervision plugin: duration choice
 
