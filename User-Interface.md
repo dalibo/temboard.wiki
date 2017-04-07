@@ -46,15 +46,21 @@ For some monitoring pages, it may be useful to display them with no menu, navbar
 
 ## Activity plugin
 
-### pause/resume
+### ~~pause/resume~~
 
 ![capture du 2017-03-17 14-45-13](https://cloud.githubusercontent.com/assets/319774/24045743/64c8b57c-0b20-11e7-81b7-b715bc3ac817.png)
 
-Pause/resume should be only one button.
+~~Pause/resume should be only one button.~~
 
-### Terminate backend
+### ~~Terminate backend~~
 
-Make it so the "terminate backend" button appears only appropriate.
+~~Make it so the "terminate backend" button appears only appropriate.~~
+
+### Pause
+
+Make it more obvious that activity needs to be paused in order to be able to terminate backends.
+
+Refresh duration could be displayed.
 
 ### Reword "Running"
 
