@@ -19,6 +19,10 @@ Thomas R. suggest to add something like "Please login to the PostgreSQL agent/in
 The temboard home page listing the different instances could be cleaned up. A simple list of instance could be used. Maybe not a table but cards.
 Then each instance could have it's own home page.
 
+### Empty list
+
+If the list of instances is empty, tell it and explain why.
+
 ## ~~Menu~~
 
 ~~Difference between per instance functionalities and temboard general actions could be made more obvious.
