@@ -80,6 +80,12 @@ The word running may not be accurate. Actually it shows the list of all the curr
 
 This would require an addition on the API to ask the agent for a count instead of a complete request.
 
+### Filters / Sorting
+
+Users should be able to filter the list. By database or user for example.
+
+Sorting by duration could also be useful.
+
 ## Supervision plugin: duration choice
 
 Here's a good example duration choice (period).
