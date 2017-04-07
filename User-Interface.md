@@ -44,6 +44,10 @@ If the list of instances is empty, tell it and explain why.
  - ~~"(DB) Configuration" for the database configuration files (pg_hba.conf, postgres.conf) with a multi-cog icon.~~
 ![capture du 2017-03-10 14-58-14](https://cloud.githubusercontent.com/assets/319774/23797837/105a94fc-05a2-11e7-8c54-92a29fc7f4a6.png)
 
+### Instance created with no group
+
+Prevent the user from creating an instance without a group. If the administrator creates an instance with no group, he may not see it in the list of instances on home page.
+
 ## Full screen
 
 For some monitoring pages, it may be useful to display them with no menu, navbars and full screen.
