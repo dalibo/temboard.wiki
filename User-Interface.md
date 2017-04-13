@@ -52,6 +52,20 @@ Prevent the user from creating an instance without a group. If the administrator
 
 For some monitoring pages, it may be useful to display them with no menu, navbars and full screen.
 
+## Configuration
+
+### Button to reset setting
+
+The undo icon should be changed.
+
+### Save and reload button
+
+Duplicate "save and reload button" and put one on top.
+
+### Alerts are closable
+
+Alerts to invite user to restart instance should not be closable.
+
 ## Activity plugin
 
 ### ~~pause/resume~~
