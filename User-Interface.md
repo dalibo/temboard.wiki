@@ -23,10 +23,6 @@ Then each instance could have it's own home page.
 
 If the list of instances is empty, tell it and explain why.
 
-### Instance created with no group
-
-Prevent the user from creating an instance without a group. If the administrator creates an instance with no group, he may not see it in the list of instances on home page.
-
 ## Full screen
 
 For some monitoring pages, it may be useful to display them with no menu, navbars and full screen.
