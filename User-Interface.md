@@ -76,3 +76,9 @@ This means that they could for example:
  - add/remove some charts,
  - move them around.
 Result of customization should be saved (in local storage for example).
+
+## Settings
+
+### Instance information not editable
+
+The fields filled after clicking on the "get info" button should not be editable.
