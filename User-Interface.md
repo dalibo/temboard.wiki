@@ -14,15 +14,6 @@ It would be better to make it more clear to what we are trying to login (ie. tem
 Edit: It's better now but could be even better by explaining a bit more what the login is for/
 Thomas R. suggest to add something like "Please login to the PostgreSQL agent/instance".
 
-## Home page
-
-The temboard home page listing the different instances could be cleaned up. A simple list of instance could be used. Maybe not a table but cards.
-Then each instance could have it's own home page.
-
-### Empty list
-
-If the list of instances is empty, tell it and explain why.
-
 ## Full screen
 
 For some monitoring pages, it may be useful to display them with no menu, navbars and full screen.
