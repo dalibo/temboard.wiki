@@ -1,11 +1,5 @@
 In this page anyone can add notes about the Temboard User Interface specifically on things that can be improved.
 
-## Page Headers
-
-![capture du 2017-03-07 14-10-35](https://cloud.githubusercontent.com/assets/319774/23657743/f7fcfa3a-033f-11e7-8772-e873bdcf33f6.png)
-
-It looks like page headers are clickable. They are not. We should use a color different than blue.
-
 ## Login
 
 Users can get confused by the different login forms. It's difficult to know which username/password to provide.
