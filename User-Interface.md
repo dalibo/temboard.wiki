@@ -28,12 +28,6 @@ Alerts to invite user to restart instance should not be closable.
 
 ## Activity plugin
 
-### Pause
-
-Make it more obvious that activity needs to be paused in order to be able to terminate backends.
-
-Refresh duration could be displayed.
-
 ### Reword "Running"
 
 The word running may not be accurate. Actually it shows the list of all the current backends (including blocking or waiting ones).
