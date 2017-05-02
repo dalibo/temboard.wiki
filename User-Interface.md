@@ -22,10 +22,6 @@ The undo icon should be changed.
 
 Duplicate "save and reload button" and put one on top.
 
-### Alerts are closable
-
-Alerts to invite user to restart instance should not be closable.
-
 ## Activity plugin
 
 ### Reword "Running"
