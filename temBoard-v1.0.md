@@ -28,3 +28,5 @@ Providing a clear and easy to understand user interface, with different and adap
 | Follow us on social media: http://twitter.com/dalibolabs |
 | Get involved and give us feedback: https://github.com/dalibo/temboard/issues |
 |                                            |
+
+###Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
