@@ -20,7 +20,7 @@ Providing a clear and easy to understand user interface, with different and adap
 "screenshots of the interface? I made some already with docker"
 
 ### Links and credits
-
+|    |
 |  ----------------------------------------------------- |
 |   Download: https://github.com/dalibo/temboard   |
 | Who are we? http://www.dalibo.com/en/philosophie  |
