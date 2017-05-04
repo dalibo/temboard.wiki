@@ -64,15 +64,15 @@ temBoard possède une interface claire et facile à prendre en main, avec diffé
 "Vidéo démo de Pierre"
 "screenshots? j'en ai fait quelques un avec docker"
 
-###Links and credits
+### Liens et crédits/remerciements
 
-|     **Télécharger**: https://github.com/dalibo/temboard      |
-|  ----------------------------------------------------- |
-| Qui sommes nous? http://www.dalibo.com/philosophie  |
-| Plus d'informations sur temBoard: http://temboard.io |
-| Suivez nous sur les réseaux sociaux: http://twitter.com/dalibolabs |
-| Impliquez vous et donnez nous vos retours: https://github.com/dalibo/temboard/issues |
-|                      **  **                           |
-
+|                                            |                 |
+| :------------------------------------------|:--------------------------------- |
+| **Télécharger:**                           | **https://github.com/dalibo/temboard** |
+| Qui sommes nous?                           | http://www.dalibo.com/philosophie |
+| Plus d'informations sur temBoard:          | http://temboard.io |
+| Suivez nous sur Twitter:                   | http://twitter.com/dalibolabs |
+| Impliqués vous et donnés nous vos retours: | https://github.com/dalibo/temboard/issues |
+|                                            |         |
 #### Développé par Julien Tachoires, Damien Clochard, Etienne Bersac et Pierre Giraud.
 ##### Lancé par Dalibo Labs
