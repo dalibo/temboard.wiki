@@ -20,7 +20,7 @@ Providing a clear and easy to understand user interface, with different and adap
 
 http://temboard.io/imgs/temboard.webm
 
-"screenshots of the interface? j'ai fait quelques screens avec docker mais ils ne sont pas en ligne, est ce qu'on ferait pas une section photo sur le site temboard.io?"
+*screenshots of the interface? j'ai fait quelques screens avec docker mais ils ne sont pas en ligne, est ce qu'on ferait pas une section photo sur le site temboard.io?*
 
 ### Links and credits
 |    |
