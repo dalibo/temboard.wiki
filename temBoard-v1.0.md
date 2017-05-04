@@ -13,7 +13,6 @@ temBoard introduces 3 usefull features to help you manage your instances:
 temBoard is composed of 2 basic elements:
 
    >- An lightweight agent that you need to install on every PostgreSQL server you want to manage
-
    >- A central server that will control the agents and collect metrics from them.
 
 Providing a clear and easy to understand user interface, with different and adapted charts to fit everything users may need. 
@@ -21,8 +20,9 @@ Providing a clear and easy to understand user interface, with different and adap
 "screenshots of the interface? I made some already with docker"
 
 ### Links and credits
+|    **   **       |
 |  ----------------------------------------------------- |
-| **  Download: https://github.com/dalibo/temboard  **    |
+|   Download: https://github.com/dalibo/temboard   |
 | Who are we? http://www.dalibo.com/en/philosophie  |
 | More information on temBoard: http://temboard.io |
 | Follow us on social media: http://twitter.com/dalibolabs |
