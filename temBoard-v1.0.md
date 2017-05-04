@@ -2,7 +2,7 @@
 =======================================
 Dalibo Labs is proud to announce the release of the very first version of its opensource postgreSQL tool: **temBoard**. Dalibo's experts got into the creation of this tool about two years ago. Coded in Python, a widely used high-level programming language, it was designed to provide fast and easy management of any given PostgreSQL instance. 
 
-### What is temBoard?
+### __What is temBoard?__
 
 With temBoard, any company with very low knowledge of PostgreSQL can manage as many instances as its database has running, offering self-sufficiency on basic database activities.
 temBoard introduces 3 usefull features to help you manage your instances:
