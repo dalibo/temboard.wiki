@@ -11,7 +11,6 @@ temBoard introduces 3 usefull features to help you manage your instances:
 - **Configure** multiple instances.
 
 > #### temBoard is composed of 2 basic elements:
-
    >- An lightweight agent that you need to install on every PostgreSQL server you want to manage
    >- A central server that will control the agents and collect metrics from them.
 
