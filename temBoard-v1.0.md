@@ -1,4 +1,4 @@
-### *work in progress*
+### *work in progress*  ENGLISH
 
  **temBoard v1.0**: PostgreSQL Remote Control Tool
 =======================================
@@ -37,3 +37,40 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 
 #### Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
 ##### Powered by Dalibo Labs
+
+###FRANÇAIS:
+
+**temBoard v1.0**: PostgreSQL Remote Control Tool
+=======================================
+
+Dalibo Labs est fière de vous annoncer la sortie de la première version de son outil open source pour PostgreSQL: **temBoard**. Les experts de Dalibo ont entammé la création de cet outil il y a de ça deux ans. Codé en python (un langage de programmation objet de haut niveau), il a été conçu pour permettre une gestion rapide et simple de toute instance PostgreSQL. 
+
+### Qu'est ce que temboard?
+
+Grâce à temBoard, n'importe quelle entreprise ayant peu de connaissances en postgreSQL peut gérer toutes les instances que sa base de donnée contient, offrant un maximum d'autonomie pour la gestion de son activité.
+temBoard lance trois fonctions pratiques pour vous aidez à gérer vos instances:
+- Surveillance de l'activité de vos instances
+- Optimisation
+- Configuration de multiples instances.
+    
+temboard est basé sur 2 éléments:
+- Un agent léger que vous devez installer sur le serveur PostgreSQL que vous souhiatez gérer.
+- Un serveur central qui controlera les agents et mesurera leur activité.
+    
+
+### A quoi ressemble-t-il?
+
+temBoard possède une interface claire et facile à prendre en main, avec différents types de graphiques pour couvrir tout ce dont les utilisateur auraient besoin.
+
+"Vidéo démo de Pierre"
+"screenshots? j'en ai fait quelques un avec docker"
+
+###Links and credits
+|     **Télécharger**: https://github.com/dalibo/temboard      |
+|  ----------------------------------------------------- |
+| Qui sommes nous? http://www.dalibo.com/philosophie  |
+| Plus d'informations sur temBoard: http://temboard.io |
+| Suivez nous sur les réseaux sociaux: http://twitter.com/dalibolabs |
+| Impliquez vous et donnez nous vos retours: https://github.com/dalibo/temboard/issues |
+|                      **  **                           |
+
