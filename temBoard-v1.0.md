@@ -52,11 +52,10 @@ temBoard lance trois fonctions pratiques pour vous aidez à gérer vos instances
 - Surveillance de l'activité de vos instances
 - Optimisation
 - Configuration de multiples instances.
-    
+### Comment fonctionne-t-il?    
 temboard est basé sur 2 éléments:
 - Un agent léger que vous devez installer sur le serveur PostgreSQL que vous souhiatez gérer.
 - Un serveur central qui controlera les agents et mesurera leur activité.
-    
 
 ### A quoi ressemble-t-il?
 
@@ -66,6 +65,7 @@ temBoard possède une interface claire et facile à prendre en main, avec diffé
 "screenshots? j'en ai fait quelques un avec docker"
 
 ###Links and credits
+
 |     **Télécharger**: https://github.com/dalibo/temboard      |
 |  ----------------------------------------------------- |
 | Qui sommes nous? http://www.dalibo.com/philosophie  |
@@ -74,3 +74,5 @@ temBoard possède une interface claire et facile à prendre en main, avec diffé
 | Impliquez vous et donnez nous vos retours: https://github.com/dalibo/temboard/issues |
 |                      **  **                           |
 
+#### Développé par Julien Tachoires, Damien Clochard, Etienne Bersac et Pierre Giraud.
+##### Lancé par Dalibo Labs
