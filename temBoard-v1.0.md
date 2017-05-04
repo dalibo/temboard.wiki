@@ -36,3 +36,4 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 |                                    |         |
 
 #### Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
+##### Powered by Dalibo Labs
