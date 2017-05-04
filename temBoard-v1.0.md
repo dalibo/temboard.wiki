@@ -28,11 +28,11 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 ### Links and credits
 |    |
 |  ----------------------------------------------------- |
-|   Download: https://github.com/dalibo/temboard   |
-| Who are we? http://www.dalibo.com/en/philosophie  |
-| More information on temBoard: http://temboard.io |
-| Follow us on social media: http://twitter.com/dalibolabs |
-| Get involved and give us feedback: https://github.com/dalibo/temboard/issues |
+|   Download: | https://github.com/dalibo/temboard   |
+| Who are we? | http://www.dalibo.com/en/philosophie  |
+| More information on temBoard: | http://temboard.io |
+| Follow us on social media: | http://twitter.com/dalibolabs |
+| Get involved and give us feedback: | https://github.com/dalibo/temboard/issues |
 |                                            |
 
 #### Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
