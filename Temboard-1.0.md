@@ -6,9 +6,9 @@ Dalibo Labs is proud to announce the release of the very first version of its op
 
 With temBoard, any company with very low knowledge of PostgreSQL can manage as many instances as its database has running, offering self-sufficiency on basic database activities.
 temBoard introduces 3 usefull features to help you manage your instances:
-**Monitor** your instances while running.
-**Optimize** ????
-**Configure** multiple instances.
+- **Monitor** your instances while running.
+- **Optimize** ????
+- **Configure** multiple instances.
 
 temBoard is composed of 2 basic elements:
 
@@ -21,8 +21,8 @@ Providing a clear and easy to understand user interface, with different and adap
 "screenshots of the interface? I made some already with docker"
 
 ### Links and credits
-|  Download: https://github.com/dalibo/temboard         |
 |  ----------------------------------------------------- |
+| **  Download: https://github.com/dalibo/temboard  **    |
 | Who are we? http://www.dalibo.com/en/philosophie  |
 | More information on temBoard: http://temboard.io |
 | Follow us on social media: http://twitter.com/dalibolabs |
