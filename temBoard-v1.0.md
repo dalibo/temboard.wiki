@@ -17,10 +17,10 @@ temBoard is composed of 2 basic elements:
    - An lightweight agent that you need to install on every PostgreSQL server you want to manage
    - A central server that will control the agents and collect metrics from them.
 
-Providing a clear and easy to understand user interface, with different and adapted charts to fit everything users may need. 
 ### What does it look like?
 
-http://temboard.io/imgs/temboard.webm
+temBoard provides a clear and easy to understand user interface, with different and adapted charts to fit everything users may need. 
+See for yourself: http://temboard.io/imgs/temboard.webm
 
 *screenshots of the interface? j'ai fait quelques screens avec docker mais ils ne sont pas en ligne, est ce qu'on ferait pas une section photo sur le site temboard.io?*
 
