@@ -1,3 +1,3 @@
 # Releases
 
-* [[Temboard 1.0]]
+* [[temBoard v1.0]]
