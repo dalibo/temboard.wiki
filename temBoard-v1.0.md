@@ -28,7 +28,7 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 ### Links and credits
 |                                    |    |
 | :----------------------------------|:--------------------------------- |
-| **Download: **                         | **https://github.com/dalibo/temboard** |
+| **Download:**                         | **https://github.com/dalibo/temboard** |
 | Who are we?                        | http://www.dalibo.com/en/philosophie |
 | More information on temBoard:      | http://temboard.io |
 | Follow us on social media:         | http://twitter.com/dalibolabs |
