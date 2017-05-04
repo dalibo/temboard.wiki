@@ -32,4 +32,4 @@ http://temboard.io/imgs/temboard.webm
 | Get involved and give us feedback: https://github.com/dalibo/temboard/issues |
 |                                            |
 
-### Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
+#### Developped by Julien Tachoires, Damien Clochard, Etienne Bersac and Pierre Giraud.
