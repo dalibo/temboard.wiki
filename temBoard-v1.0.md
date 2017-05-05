@@ -35,10 +35,10 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 | Get involved and give us feedback: | https://github.com/dalibo/temboard/issues |
 |                                    |         |
 
-#### Developped by Julien Tachoires, Damien Clochard, Étienne Bersac and Pierre Giraud.
+#### Developped by Julien Tachoires, Damien Clochard, [Étienne Bersac](https://github.com/bersace) and Pierre Giraud.
 ##### Powered by Dalibo Labs
 
-###FRANÇAIS:
+### FRANÇAIS
 
 **temBoard v1.0**: PostgreSQL Remote Control Tool
 =======================================
@@ -74,5 +74,5 @@ temBoard possède une interface claire et facile à prendre en main, avec diffé
 | Suivez nous sur Twitter:                   | http://twitter.com/dalibolabs |
 | Impliqués vous et donnés nous vos retours: | https://github.com/dalibo/temboard/issues |
 |                                            |         |
-#### Développé par Julien Tachoires, Damien Clochard, Etienne Bersac et Pierre Giraud.
+#### Développé par Julien Tachoires, Damien Clochard, [Étienne Bersac](https://github.com/bersace) et Pierre Giraud.
 ##### Lancé par Dalibo Labs
