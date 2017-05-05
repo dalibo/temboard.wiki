@@ -74,5 +74,5 @@ temBoard possède une interface claire et facile à prendre en main, avec diffé
 | Suivez nous sur Twitter:                   | http://twitter.com/dalibolabs |
 | Impliqués vous et donnés nous vos retours: | https://github.com/dalibo/temboard/issues |
 |                                            |         |
-#### Développé par Julien Tachoires, Damien Clochard, [Étienne Bersac](https://github.com/bersace) et Pierre Giraud.
+#### Développé par [Julien Tachoires](https://github.com/julmon), [Damien Clochard](https://github.com/daamien), [Étienne Bersac](https://github.com/bersace) et [Pierre Giraud](https://github.com/pgiraud).
 ##### Lancé par Dalibo Labs
