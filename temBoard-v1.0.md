@@ -35,7 +35,7 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 | Get involved and give us feedback: | https://github.com/dalibo/temboard/issues |
 |                                    |         |
 
-#### Developped by [Julien Tachoires](https://github.com/julmon), [Damien Clochard](https://github.com/daamien), [Étienne Bersac](https://github.com/bersace) et [Pierre Giraud](https://github.com/pgiraud).
+#### Developped by [Julien Tachoires](https://github.com/julmon), [Damien Clochard](https://github.com/daamien), [Étienne Bersac](https://github.com/bersace) and [Pierre Giraud](https://github.com/pgiraud).
 ##### Powered by Dalibo Labs
 
 ### FRANÇAIS
