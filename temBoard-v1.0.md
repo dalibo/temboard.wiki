@@ -9,7 +9,7 @@ Dalibo Labs is proud to announce the release of the very first version of its op
 With temBoard, any company with very low knowledge of PostgreSQL can manage as many instances as its database has running, offering self-sufficiency on basic database activities.
 temBoard introduces 3 usefull features to help you manage your instances:
 - **Monitor** your instances while running.
-- **Optimize** ????
+- **Manage** your instances easily.
 - **Configure** multiple instances.
 
 ### How does it work ?
