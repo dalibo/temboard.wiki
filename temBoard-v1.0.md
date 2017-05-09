@@ -20,7 +20,7 @@ temBoard is composed of 2 basic elements:
 ### What does it look like?
 
 temBoard provides a clear and easy to understand user interface, with different and adapted charts to fit everything users may need. 
-****
+
 See for yourself: http://temboard.io/imgs/temboard.webm
 
 *screenshots of the interface? j'ai fait quelques screens avec docker mais ils ne sont pas en ligne, est ce qu'on ferait pas une section photo sur le site temboard.io?*
@@ -35,12 +35,19 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 | Follow us on social media:         | http://twitter.com/dalibolabs |
 | Get involved and give us feedback: | https://github.com/dalibo/temboard/issues |
 |                                    |         |
+***
+**About Dalibo Labs**:
 
+Dalibo Labs is the software development section in Dalibo. We design open source tools and softwares mainly for PostgreSQL. We also publish various resources about PostgreSQL and related topics. Dalibo Labs is also Dalibo's window to the international and french community, here you can quickly pick up on our contributions and keep up with our most recent news an releases.
+_(à voir)_
+***
 **About DALIBO**:
 
 DALIBO is the leading PostgreSQL company in France, providing support, trainings and consulting to its customers since 2005. The company contributes to the PostgreSQL community in various ways, including : code, articles, translations, free conferences and workshops.
+***
+#### Developped by Dalibo, with the participation of [Julien Tachoires](https://github.com/julmon), [Étienne Bersac](https://github.com/bersace), [Pierre Giraud](https://github.com/pgiraud), [Damien Clochard](https://github.com/daamien) and other contributors.
+***
 
-**Developped by** Dalibo, with the participation of [Julien Tachoires](https://github.com/julmon), [Étienne Bersac](https://github.com/bersace), [Pierre Giraud](https://github.com/pgiraud), [Damien Clochard](https://github.com/daamien) and other contributors.
 
 
 ### FRANÇAIS
