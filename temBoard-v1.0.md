@@ -45,8 +45,8 @@ _(à voir)_
 
 DALIBO is the leading PostgreSQL company in France, providing support, trainings and consulting to its customers since 2005. The company contributes to the PostgreSQL community in various ways, including : code, articles, translations, free conferences and workshops.
 ***
-#### Developped by Dalibo, with the participation of [Julien Tachoires](https://github.com/julmon), [Étienne Bersac](https://github.com/bersace), [Pierre Giraud](https://github.com/pgiraud), [Damien Clochard](https://github.com/daamien) and other contributors.
-***
+**Developped by** Dalibo, with the participation of [Julien Tachoires](https://github.com/julmon), [Étienne Bersac](https://github.com/bersace), [Pierre Giraud](https://github.com/pgiraud), [Damien Clochard](https://github.com/daamien) and other contributors.
+
 
 
 
