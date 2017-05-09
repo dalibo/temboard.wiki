@@ -31,12 +31,17 @@ See for yourself: http://temboard.io/imgs/temboard.webm
 | **Download:**                         | **https://github.com/dalibo/temboard** |
 | Who are we?                        | http://www.dalibo.com/en/philosophie |
 | More information on temBoard:      | http://temboard.io |
+| Documentation:                     | http://temboard.readthedocs.io/en/master/ |
 | Follow us on social media:         | http://twitter.com/dalibolabs |
 | Get involved and give us feedback: | https://github.com/dalibo/temboard/issues |
 |                                    |         |
 
-#### Developped by [Julien Tachoires](https://github.com/julmon), [Damien Clochard](https://github.com/daamien), [Étienne Bersac](https://github.com/bersace) and [Pierre Giraud](https://github.com/pgiraud).
-##### Powered by Dalibo Labs
+**About DALIBO**:
+
+DALIBO is the leading PostgreSQL company in France, providing support, trainings and consulting to its customers since 2005. The company contributes to the PostgreSQL community in various ways, including : code, articles, translations, free conferences and workshops.
+
+#### Developped by Dalibo, with the participation of [Julien Tachoires](https://github.com/julmon), [Étienne Bersac](https://github.com/bersace), [Pierre Giraud](https://github.com/pgiraud), [Damien Clochard](https://github.com/daamien) and other contributors.
+
 
 ### FRANÇAIS
 
