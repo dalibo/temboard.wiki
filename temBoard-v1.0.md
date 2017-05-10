@@ -22,8 +22,8 @@ temBoard is composed of 2 basic elements:
 temBoard provides a clear and easy to understand user interface, with different and adapted charts to fit everything users may need. 
 
 See for yourself: 
-![](https://cloud.githubusercontent.com/assets/27353905/25888251/c10ad224-3565-11e7-8c08-e10e42bbc77a.png)
-![](https://cloud.githubusercontent.com/assets/27353905/25888252/c10b319c-3565-11e7-9d52-ece0ecfed5b2.png)
+![](https://cloud.githubusercontent.com/assets/27353905/25892349/747e96ac-3574-11e7-8e0c-75b1dd90fc32.png)
+![](https://cloud.githubusercontent.com/assets/27353905/25892350/7481cbd8-3574-11e7-8e53-9361c24f3ed8.png)
 
 Or watch our Demo: http://temboard.io/imgs/temboard.webm
 
