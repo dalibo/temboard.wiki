@@ -57,3 +57,11 @@ Result of customization should be saved (in local storage for example).
 ### Instance information not editable
 
 The fields filled after clicking on the "get info" button should not be editable.
+
+## Status
+
+Tell the user how long ago was the last check (30 sec ago).
+
+## Charts
+
+Highlight areas for unavailable postgres instance.
