@@ -14,10 +14,6 @@ For some monitoring pages, it may be useful to display them with no menu, navbar
 
 ## Configuration
 
-### Button to reset setting
-
-The undo icon should be changed.
-
 ### Save and reload button
 
 Duplicate "save and reload button" and put one on top.
@@ -34,29 +30,11 @@ The word running may not be accurate. Actually it shows the list of all the curr
 
 This would require an addition on the API to ask the agent for a count instead of a complete request.
 
-### Filters / Sorting
+## Monitoring: Customizable
 
-Users should be able to filter the list. By database or user for example.
-
-Sorting by duration could also be useful.
-
-## Supervision plugin: grouping charts by type of metric
-
-Some charts are related to system metric only (loadavg, cpu, memory etc..) and others are related to PostgreSQL stuffs. It would be nice to identify (visually) each type and grouping charts for each type.
-
-## Dashboard and Monitoring: Customizable
-
-It would be nice if users could customize the dashboard and monitoring pages.
-This means that they could for example:
- - add/remove some charts,
- - move them around.
 Result of customization should be saved (in local storage for example).
 
 ## Settings
-
-### Instance information not editable
-
-The fields filled after clicking on the "get info" button should not be editable.
 
 ## Status
 
