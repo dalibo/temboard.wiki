@@ -30,9 +30,6 @@ The word running may not be accurate. Actually it shows the list of all the curr
 
 This would require an addition on the API to ask the agent for a count instead of a complete request.
 
-## Monitoring: Customizable
-
-Result of customization should be saved (in local storage for example).
 
 ## Settings
 
